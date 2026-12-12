@@ -1,0 +1,10 @@
+{
+  "description": "A mobile-friendly wedding invitation for Yaseen and Niha Mariyam, featuring an animated envelope, event details, countdown, venue directions, RSVP, and music.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
