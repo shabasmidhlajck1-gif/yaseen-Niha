@@ -13,8 +13,7 @@ export default defineConfig(({ mode }) => {
   const emitSourcemaps = mode === 'development'
 
   return {
-    base: '/yaseen-wedding-invitation/',
-    build: {
+base: '/Yaseen-Niha/',    build: {
       sourcemap: emitSourcemaps ? 'inline' : false,
       minify: !emitSourcemaps,
     },
